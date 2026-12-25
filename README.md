@@ -6,6 +6,10 @@ Cognify memantau 5 sinyal behavioral pasif dari smartphone — tanpa membaca kon
 
 ---
 
+## Architecture
+
+![Cognify Architecture](assets/architecture.svg)
+
 ## 👤 Demo Accounts
 
 | Role | Email | Password |
