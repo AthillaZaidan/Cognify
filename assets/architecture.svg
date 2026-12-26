@@ -2,9 +2,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
   <defs>
     <linearGradient id="cog-title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="0%" stop-color="#2563eb"/>
       <stop offset="50%" stop-color="#2563eb"/>
-      <stop offset="100%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#2563eb"/>
     </linearGradient>
     <filter id="cog-title-shadow" x="-10%" y="-30%" width="120%" height="180%">
       <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#2563eb" flood-opacity="0.28"/>
@@ -13,22 +13,22 @@
       <feDropShadow dx="0" dy="1.5" stdDeviation="2.5" flood-color="#0f172a" flood-opacity="0.06"/>
     </filter>
     <marker id="cog-arrow-dark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1e293b"/>
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0f172a"/>
     </marker>
     <marker id="cog-arrow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
       <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563eb"/>
     </marker>
     <marker id="cog-arrow-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#6d28d9"/>
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1d4ed8"/>
     </marker>
     <marker id="cog-arrow-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d97706"/>
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#334155"/>
     </marker>
     <marker id="cog-arrow-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0f766e"/>
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#334155"/>
     </marker>
     <marker id="cog-arrow-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#059669"/>
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563eb"/>
     </marker>
     <marker id="cog-arrow-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
       <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#dc2626"/>
@@ -39,28 +39,28 @@
   <text x="640.0" y="41" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle" >Cognify Architecture</text>
   <text x="640.0" y="70" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#475569" text-anchor="middle" >Privacy-First ADHD Relapse Early Detection · Passive Mobile Metadata · Z-Score + IsolationForest + SHAP</text>
   <rect x="862" y="18" width="390" height="30" rx="7" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
-  <line x1="874" y1="33" x2="896" y2="33" stroke="#1e293b" stroke-width="1.6" marker-end="url(#cog-arrow-dark)"/>
+  <line x1="874" y1="33" x2="896" y2="33" stroke="#0f172a" stroke-width="1.6" marker-end="url(#cog-arrow-dark)"/>
   <text x="902" y="36.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#334155" text-anchor="start" >Live API Flow</text>
-  <line x1="989.45" y1="33" x2="1011.45" y2="33" stroke="#1e293b" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#cog-arrow-dark)"/>
+  <line x1="989.45" y1="33" x2="1011.45" y2="33" stroke="#0f172a" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#cog-arrow-dark)"/>
   <text x="1017.45" y="36.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#334155" text-anchor="start" >ML / Offline Eval</text>
   <rect x="1127.5" y="27.5" width="12" height="11" rx="2.5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="2.5,2"/>
   <text x="1144.5" y="36.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#334155" text-anchor="start" >Privacy Boundary</text>
   <rect x="28" y="98" width="198" height="174" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5" stroke-dasharray="5,4"/>
   <rect x="40" y="87.5" width="109.7" height="21" rx="4.5" fill="#0f172a"/>
   <text x="94.85" y="101.7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle" >Mobile Client</text>
-  <rect x="254" y="98" width="224" height="174" rx="10" fill="#fffdf8" stroke="#d97706" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <rect x="254" y="98" width="224" height="174" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5" stroke-dasharray="5,4"/>
   <rect x="266" y="87.5" width="137.3" height="21" rx="4.5" fill="#0f172a"/>
   <text x="334.65" y="101.7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle" >Passive Telemetry</text>
-  <rect x="506" y="98" width="250" height="174" rx="10" fill="#f7fefe" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <rect x="506" y="98" width="250" height="174" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5" stroke-dasharray="5,4"/>
   <rect x="518" y="87.5" width="123.5" height="21" rx="4.5" fill="#0f172a"/>
   <text x="579.75" y="101.7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle" >FastAPI Backend</text>
-  <rect x="784" y="98" width="276" height="174" rx="10" fill="#faf8ff" stroke="#6d28d9" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <rect x="784" y="98" width="276" height="174" rx="10" fill="#f8fafc" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="5,4"/>
   <rect x="796" y="87.5" width="130.4" height="21" rx="4.5" fill="#0f172a"/>
   <text x="861.2" y="101.7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle" >Hybrid ML Engine</text>
-  <rect x="1088" y="98" width="164" height="174" rx="10" fill="#f7fbff" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <rect x="1088" y="98" width="164" height="174" rx="10" fill="#f8fafc" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5,4"/>
   <rect x="1100" y="87.5" width="89.0" height="21" rx="4.5" fill="#0f172a"/>
   <text x="1144.5" y="101.7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle" >Data Layer</text>
-  <rect x="42" y="122" width="170" height="134" rx="8" fill="#ffffff" stroke="#60a5fa" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
+  <rect x="42" y="122" width="170" height="134" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
   <rect x="52" y="113.5" width="95.8" height="17" rx="3.5" fill="#0f172a"/>
   <text x="99.9" y="125.2" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#ffffff" text-anchor="middle" >Expo · RN 0.81</text>
   <rect x="120" y="142" width="14" height="22" rx="2.8" fill="none" stroke="#2563eb" stroke-width="1.7"/><line x1="124" y1="160.5" x2="130" y2="160.5" stroke="#2563eb" stroke-width="1.7" stroke-linecap="round"/><circle cx="127" cy="151" r="3.2" fill="none" stroke="#2563eb" stroke-width="1.4"/>
@@ -69,29 +69,29 @@
   <text x="127" y="213" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.1" font-weight="500" fill="#475569" text-anchor="middle" >AppState passive hook</text>
   <text x="127" y="228" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.1" font-weight="500" fill="#475569" text-anchor="middle" >Axios + mock fallback</text>
   <text x="127" y="245" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.1" font-weight="700" fill="#2563eb" text-anchor="middle" >Patient &amp; Psychologist</text>
-  <rect x="268" y="122" width="196" height="134" rx="8" fill="#ffffff" stroke="#fb923c" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
+  <rect x="268" y="122" width="196" height="134" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
   <rect x="278" y="113.5" width="130.0" height="17" rx="3.5" fill="#0f172a"/>
   <text x="343.0" y="125.2" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#ffffff" text-anchor="middle" >5 Behavioral Signals</text>
-  <polyline points="355,154 360,154 363,145 367,161 370.5,150 373,154 377,154" fill="none" stroke="#ea580c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="355,154 360,154 363,145 367,161 370.5,150 373,154 377,154" fill="none" stroke="#334155" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="366" y="181" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0f172a" text-anchor="middle" >Metadata Signals</text>
   <text x="366" y="198" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.1" font-weight="500" fill="#475569" text-anchor="middle" >Sleep · App switching/hr</text>
   <text x="366" y="213" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.1" font-weight="500" fill="#475569" text-anchor="middle" >Screen time &amp; variance</text>
   <text x="366" y="228" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.1" font-weight="500" fill="#475569" text-anchor="middle" >Session fragmentation</text>
-  <text x="366" y="245" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#ea580c" text-anchor="middle" >zero content read</text>
+  <text x="366" y="245" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#334155" text-anchor="middle" >zero content read</text>
   <rect x="254" y="290" width="224" height="44" rx="7" fill="#fef2f2" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="4,3"/>
   <text x="366" y="308" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#dc2626" text-anchor="middle" >× Strict Privacy Boundary</text>
   <text x="366" y="323" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="500" fill="#991b1b" text-anchor="middle" >no messages, app content, URLs, or audio captured</text>
   <line x1="366" y1="272" x2="366" y2="290" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="3,2.5" marker-end="url(#cog-arrow-red)"/>
-  <rect x="520" y="122" width="106" height="134" rx="8" fill="#ffffff" stroke="#2dd4bf" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
+  <rect x="520" y="122" width="106" height="134" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
   <rect x="530" y="113.5" width="61.6" height="17" rx="3.5" fill="#0f172a"/>
   <text x="560.8" y="125.2" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#ffffff" text-anchor="middle" >REST API</text>
-  <rect x="563" y="144" width="20" height="7" rx="1.8" fill="none" stroke="#0f766e" stroke-width="1.6"/><rect x="563" y="155" width="20" height="7" rx="1.8" fill="none" stroke="#0f766e" stroke-width="1.6"/><circle cx="567" cy="147.5" r="1.2" fill="#0f766e"/><circle cx="567" cy="158.5" r="1.2" fill="#0f766e"/>
+  <rect x="563" y="144" width="20" height="7" rx="1.8" fill="none" stroke="#334155" stroke-width="1.6"/><rect x="563" y="155" width="20" height="7" rx="1.8" fill="none" stroke="#334155" stroke-width="1.6"/><circle cx="567" cy="147.5" r="1.2" fill="#334155"/><circle cx="567" cy="158.5" r="1.2" fill="#334155"/>
   <text x="573" y="181" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f172a" text-anchor="middle" >FastAPI</text>
   <text x="573" y="198" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.9" font-weight="500" fill="#475569" text-anchor="middle" >12 endpoints</text>
   <text x="573" y="213" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.7" font-weight="500" fill="#475569" text-anchor="middle" >/dashboard</text>
   <text x="573" y="228" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="500" fill="#475569" text-anchor="middle" >/analyze · /alerts</text>
-  <text x="573" y="245" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.9" font-weight="700" fill="#0f766e" text-anchor="middle" >main.py</text>
-  <rect x="636" y="122" width="106" height="134" rx="8" fill="#ffffff" stroke="#60a5fa" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
+  <text x="573" y="245" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.9" font-weight="700" fill="#334155" text-anchor="middle" >main.py</text>
+  <rect x="636" y="122" width="106" height="134" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
   <rect x="646" y="113.5" width="67.3" height="17" rx="3.5" fill="#0f172a"/>
   <text x="679.65" y="125.2" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#ffffff" text-anchor="middle" >Proxy Map</text>
   <polygon points="689,144 699,149 689,154 679,149" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-linejoin="round"/><polyline points="679,154.5 689,159.5 699,154.5" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-linejoin="round"/><polyline points="679,159 689,164 699,159" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-linejoin="round"/>
@@ -100,25 +100,25 @@
   <text x="689" y="213" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.8" font-weight="500" fill="#475569" text-anchor="middle" >9 actigraphy</text>
   <text x="689" y="228" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.8" font-weight="500" fill="#475569" text-anchor="middle" >proxy features</text>
   <text x="689" y="245" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2563eb" text-anchor="middle" >StandardScaler</text>
-  <rect x="798" y="122" width="118" height="134" rx="8" fill="#ffffff" stroke="#a78bfa" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
+  <rect x="798" y="122" width="118" height="134" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
   <rect x="808" y="113.5" width="90.1" height="17" rx="3.5" fill="#0f172a"/>
   <text x="853.05" y="125.2" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#ffffff" text-anchor="middle" >Anomaly Model</text>
-  <path d="M 857 143 L 859.4 150.6 L 867 153 L 859.4 155.4 L 857 163 L 854.6 155.4 L 847 153 L 854.6 150.6 Z" fill="none" stroke="#6d28d9" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M 857 143 L 859.4 150.6 L 867 153 L 859.4 155.4 L 857 163 L 854.6 155.4 L 847 153 L 854.6 150.6 Z" fill="none" stroke="#1d4ed8" stroke-width="1.6" stroke-linejoin="round"/>
   <text x="857" y="181" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="700" fill="#0f172a" text-anchor="middle" >IsolationForest</text>
   <text x="857" y="198" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="500" fill="#475569" text-anchor="middle" >200 trees · cont 0.05</text>
   <text x="857" y="213" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.7" font-weight="500" fill="#475569" text-anchor="middle" >+ Z-score vs base</text>
   <text x="857" y="228" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.7" font-weight="500" fill="#475569" text-anchor="middle" >WCS + 3d slope</text>
-  <text x="857" y="245" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#6d28d9" text-anchor="middle" >risk classification</text>
-  <rect x="928" y="122" width="118" height="134" rx="8" fill="#ffffff" stroke="#818cf8" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
+  <text x="857" y="245" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#1d4ed8" text-anchor="middle" >risk classification</text>
+  <rect x="928" y="122" width="118" height="134" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
   <rect x="938" y="113.5" width="95.8" height="17" rx="3.5" fill="#0f172a"/>
   <text x="985.9" y="125.2" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#ffffff" text-anchor="middle" >Explainability</text>
-  <rect x="978" y="154" width="4" height="8" rx="1" fill="#4338ca"/><rect x="985" y="148" width="4" height="14" rx="1" fill="#4338ca"/><rect x="992" y="144" width="4" height="18" rx="1" fill="#4338ca"/>
+  <rect x="978" y="154" width="4" height="8" rx="1" fill="#1d4ed8"/><rect x="985" y="148" width="4" height="14" rx="1" fill="#1d4ed8"/><rect x="992" y="144" width="4" height="18" rx="1" fill="#1d4ed8"/>
   <text x="987" y="181" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a" text-anchor="middle" >SHAP Tree</text>
   <text x="987" y="198" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.8" font-weight="500" fill="#475569" text-anchor="middle" >TreeExplainer</text>
   <text x="987" y="213" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="500" fill="#475569" text-anchor="middle" >per-feature contrib.</text>
   <text x="987" y="228" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="500" fill="#475569" text-anchor="middle" >top-2 drift signals</text>
-  <text x="987" y="245" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#4338ca" text-anchor="middle" >CBT trigger pick</text>
-  <rect x="1102" y="122" width="136" height="134" rx="8" fill="#ffffff" stroke="#60a5fa" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
+  <text x="987" y="245" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#1d4ed8" text-anchor="middle" >CBT trigger pick</text>
+  <rect x="1102" y="122" width="136" height="134" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
   <rect x="1112" y="113.5" width="73.0" height="17" rx="3.5" fill="#0f172a"/>
   <text x="1148.5" y="125.2" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#ffffff" text-anchor="middle" >PostgreSQL</text>
   <ellipse cx="1170" cy="146" rx="10" ry="3.8" fill="none" stroke="#2563eb" stroke-width="1.7"/>
@@ -129,41 +129,41 @@
   <text x="1170" y="213" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="500" fill="#475569" text-anchor="middle" >JSONB baselines</text>
   <text x="1170" y="228" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="500" fill="#475569" text-anchor="middle" >SHAP &amp; alerts</text>
   <text x="1170" y="245" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#2563eb" text-anchor="middle" >schema.sql</text>
-  <line x1="212" y1="189" x2="266" y2="189" stroke="#1e293b" stroke-width="1.6" marker-end="url(#cog-arrow-dark)"/>
-  <line x1="464" y1="189" x2="518" y2="189" stroke="#1e293b" stroke-width="1.6" marker-end="url(#cog-arrow-dark)"/>
-  <line x1="626" y1="189" x2="634" y2="189" stroke="#1e293b" stroke-width="1.4" marker-end="url(#cog-arrow-dark)"/>
-  <line x1="742" y1="189" x2="796" y2="189" stroke="#1e293b" stroke-width="1.6" marker-end="url(#cog-arrow-dark)"/>
-  <line x1="916" y1="189" x2="926" y2="189" stroke="#1e293b" stroke-width="1.4" marker-end="url(#cog-arrow-dark)"/>
-  <line x1="1046" y1="189" x2="1100" y2="189" stroke="#1e293b" stroke-width="1.6" marker-end="url(#cog-arrow-dark)"/>
-  <rect x="28" y="366" width="354" height="232" rx="10" fill="#f7fefe" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="212" y1="189" x2="266" y2="189" stroke="#0f172a" stroke-width="1.6" marker-end="url(#cog-arrow-dark)"/>
+  <line x1="464" y1="189" x2="518" y2="189" stroke="#0f172a" stroke-width="1.6" marker-end="url(#cog-arrow-dark)"/>
+  <line x1="626" y1="189" x2="634" y2="189" stroke="#0f172a" stroke-width="1.4" marker-end="url(#cog-arrow-dark)"/>
+  <line x1="742" y1="189" x2="796" y2="189" stroke="#0f172a" stroke-width="1.6" marker-end="url(#cog-arrow-dark)"/>
+  <line x1="916" y1="189" x2="926" y2="189" stroke="#0f172a" stroke-width="1.4" marker-end="url(#cog-arrow-dark)"/>
+  <line x1="1046" y1="189" x2="1100" y2="189" stroke="#0f172a" stroke-width="1.6" marker-end="url(#cog-arrow-dark)"/>
+  <rect x="28" y="366" width="354" height="232" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5" stroke-dasharray="5,4"/>
   <rect x="40" y="355.5" width="227.0" height="21" rx="4.5" fill="#0f172a"/>
   <text x="153.5" y="369.7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle" >Patient &amp; Clinician Experience</text>
-  <rect x="408" y="366" width="444" height="232" rx="10" fill="#faf8ff" stroke="#6d28d9" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <rect x="408" y="366" width="444" height="232" rx="10" fill="#f8fafc" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="5,4"/>
   <rect x="420" y="355.5" width="240.8" height="21" rx="4.5" fill="#0f172a"/>
   <text x="540.4" y="369.7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle" >POST /analyze Inference Pipeline</text>
-  <rect x="878" y="366" width="374" height="232" rx="10" fill="#f7fbff" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <rect x="878" y="366" width="374" height="232" rx="10" fill="#f8fafc" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5,4"/>
   <rect x="890" y="355.5" width="227.0" height="21" rx="4.5" fill="#0f172a"/>
   <text x="1003.5" y="369.7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle" >Clinical Training &amp; Validation</text>
-  <rect x="44" y="392" width="155" height="86" rx="8" fill="#ffffff" stroke="#2dd4bf" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
+  <rect x="44" y="392" width="155" height="86" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
   <rect x="54" y="383.5" width="90.1" height="17" rx="3.5" fill="#0f172a"/>
   <text x="99.05000000000001" y="395.2" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#ffffff" text-anchor="middle" >Patient Views</text>
   <text x="56" y="417" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.9" font-weight="600" fill="#0f172a" text-anchor="start" >• Risk Badge (3-tier)</text>
   <text x="56" y="433" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.7" font-weight="500" fill="#475569" text-anchor="start" >• Anomaly Card + why</text>
   <text x="56" y="449" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.7" font-weight="500" fill="#475569" text-anchor="start" >• 7d Habits &amp; Sleep</text>
-  <text x="56" y="465" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.7" font-weight="600" fill="#0f766e" text-anchor="start" >• CBT micro-actions</text>
-  <rect x="211" y="392" width="155" height="86" rx="8" fill="#ffffff" stroke="#60a5fa" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
+  <text x="56" y="465" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.7" font-weight="600" fill="#334155" text-anchor="start" >• CBT micro-actions</text>
+  <rect x="211" y="392" width="155" height="86" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
   <rect x="221" y="383.5" width="84.4" height="17" rx="3.5" fill="#0f172a"/>
   <text x="263.2" y="395.2" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#ffffff" text-anchor="middle" >Psychologist</text>
   <text x="223" y="417" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.9" font-weight="600" fill="#0f172a" text-anchor="start" >• Patients by WCS risk</text>
   <text x="223" y="433" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.7" font-weight="500" fill="#475569" text-anchor="start" >• Live Alert Feed</text>
   <text x="223" y="449" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.7" font-weight="500" fill="#475569" text-anchor="start" >• Acknowledge + notes</text>
   <text x="223" y="465" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="600" fill="#2563eb" text-anchor="start" >• Stable / Mild / Attn</text>
-  <rect x="44" y="492" width="322" height="90" rx="8" fill="#ffffff" stroke="#fb923c" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
-  <circle cx="64" cy="517" r="8" fill="#0f766e"/>
+  <rect x="44" y="492" width="322" height="90" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
+  <circle cx="64" cy="517" r="8" fill="#334155"/>
   <text x="64" y="520.3" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#ffffff" text-anchor="middle" >1</text>
   <text x="80" y="516" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#0f172a" text-anchor="start" >Targeted CBT Micro-Interventions</text>
   <text x="80" y="529" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="500" fill="#475569" text-anchor="start" >Top-2 anomalous signals trigger Focus Reset / Wind-Down</text>
-  <circle cx="64" cy="557" r="8" fill="#ea580c"/>
+  <circle cx="64" cy="557" r="8" fill="#334155"/>
   <text x="64" y="560.3" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#ffffff" text-anchor="middle" >2</text>
   <text x="80" y="556" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#0f172a" text-anchor="start" >Standalone Demo Mode</text>
   <text x="80" y="569" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="500" fill="#475569" text-anchor="start" >Ships 5 patients + 1 psychologist mock (no backend needed)</text>
@@ -172,83 +172,83 @@
   <text x="471.0" y="415" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#2563eb" text-anchor="middle" >1. Proxy</text>
   <text x="471.0" y="433" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="middle" >9 Features</text>
   <text x="471.0" y="447" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.2" font-weight="500" fill="#64748b" text-anchor="middle" >actigraphy map</text>
-  <line x1="519" y1="426" x2="529" y2="426" stroke="#1e293b" stroke-width="1.3" marker-end="url(#cog-arrow-dark)"/>
+  <line x1="519" y1="426" x2="529" y2="426" stroke="#0f172a" stroke-width="1.3" marker-end="url(#cog-arrow-dark)"/>
   <rect x="530" y="392" width="94" height="68" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
-  <path d="M 538 392 L 616 392 Q 624 392 624 397 L 530 397 Q 530 392 538 392 Z" fill="#6d28d9"/>
-  <text x="577.0" y="415" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#6d28d9" text-anchor="middle" >2. Detect</text>
+  <path d="M 538 392 L 616 392 Q 624 392 624 397 L 530 397 Q 530 392 538 392 Z" fill="#1d4ed8"/>
+  <text x="577.0" y="415" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#1d4ed8" text-anchor="middle" >2. Detect</text>
   <text x="577.0" y="433" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="middle" >IF Score</text>
   <text x="577.0" y="447" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.2" font-weight="500" fill="#64748b" text-anchor="middle" >200 trees, cont .05</text>
-  <line x1="625" y1="426" x2="635" y2="426" stroke="#1e293b" stroke-width="1.3" marker-end="url(#cog-arrow-dark)"/>
+  <line x1="625" y1="426" x2="635" y2="426" stroke="#0f172a" stroke-width="1.3" marker-end="url(#cog-arrow-dark)"/>
   <rect x="636" y="392" width="94" height="68" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
-  <path d="M 644 392 L 722 392 Q 730 392 730 397 L 636 397 Q 636 392 644 392 Z" fill="#4338ca"/>
-  <text x="683.0" y="415" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#4338ca" text-anchor="middle" >3. Explain</text>
+  <path d="M 644 392 L 722 392 Q 730 392 730 397 L 636 397 Q 636 392 644 392 Z" fill="#1d4ed8"/>
+  <text x="683.0" y="415" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#1d4ed8" text-anchor="middle" >3. Explain</text>
   <text x="683.0" y="433" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="middle" >SHAP + Z</text>
   <text x="683.0" y="447" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.2" font-weight="500" fill="#64748b" text-anchor="middle" >vs personal base</text>
-  <line x1="731" y1="426" x2="741" y2="426" stroke="#1e293b" stroke-width="1.3" marker-end="url(#cog-arrow-dark)"/>
+  <line x1="731" y1="426" x2="741" y2="426" stroke="#0f172a" stroke-width="1.3" marker-end="url(#cog-arrow-dark)"/>
   <rect x="742" y="392" width="94" height="68" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
-  <path d="M 750 392 L 828 392 Q 836 392 836 397 L 742 397 Q 742 392 750 392 Z" fill="#059669"/>
-  <text x="789.0" y="415" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#059669" text-anchor="middle" >4. Triage</text>
+  <path d="M 750 392 L 828 392 Q 836 392 836 397 L 742 397 Q 742 392 750 392 Z" fill="#2563eb"/>
+  <text x="789.0" y="415" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#2563eb" text-anchor="middle" >4. Triage</text>
   <text x="789.0" y="433" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="middle" >WCS Risk</text>
   <text x="789.0" y="447" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.2" font-weight="500" fill="#64748b" text-anchor="middle" >alert + CBT pick</text>
-  <rect x="424" y="474" width="412" height="108" rx="8" fill="#ffffff" stroke="#a78bfa" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
+  <rect x="424" y="474" width="412" height="108" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
   <rect x="434" y="465.5" width="221.2" height="17" rx="3.5" fill="#0f172a"/>
   <text x="544.6" y="477.2" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#ffffff" text-anchor="middle" >Top SHAP Feature Weights &amp; DB Tables</text>
-  <text x="436" y="505.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="600" fill="#1e293b" text-anchor="start" >burst_rate</text>
+  <text x="436" y="505.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="600" fill="#0f172a" text-anchor="start" >burst_rate</text>
   <rect x="526" y="498.0" width="118" height="8" rx="4" fill="#e2e8f0"/>
-  <rect x="526" y="498.0" width="90.5" height="8" rx="4" fill="#6d28d9"/>
-  <text x="651" y="505.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#6d28d9" text-anchor="start" >15.6%</text>
-  <text x="436" y="522.0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="600" fill="#1e293b" text-anchor="start" >inactive_bout</text>
+  <rect x="526" y="498.0" width="90.5" height="8" rx="4" fill="#1d4ed8"/>
+  <text x="651" y="505.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#1d4ed8" text-anchor="start" >15.6%</text>
+  <text x="436" y="522.0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="600" fill="#0f172a" text-anchor="start" >inactive_bout</text>
   <rect x="526" y="514.5" width="118" height="8" rx="4" fill="#e2e8f0"/>
-  <rect x="526" y="514.5" width="82.4" height="8" rx="4" fill="#4338ca"/>
-  <text x="651" y="522.0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#4338ca" text-anchor="start" >14.2%</text>
-  <text x="436" y="538.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="600" fill="#1e293b" text-anchor="start" >pct_zeros</text>
+  <rect x="526" y="514.5" width="82.4" height="8" rx="4" fill="#1d4ed8"/>
+  <text x="651" y="522.0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#1d4ed8" text-anchor="start" >14.2%</text>
+  <text x="436" y="538.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="600" fill="#0f172a" text-anchor="start" >pct_zeros</text>
   <rect x="526" y="531.0" width="118" height="8" rx="4" fill="#e2e8f0"/>
   <rect x="526" y="531.0" width="73.1" height="8" rx="4" fill="#2563eb"/>
   <text x="651" y="538.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#2563eb" text-anchor="start" >12.6%</text>
-  <text x="436" y="555.0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="600" fill="#1e293b" text-anchor="start" >activity_entropy</text>
+  <text x="436" y="555.0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="600" fill="#0f172a" text-anchor="start" >activity_entropy</text>
   <rect x="526" y="547.5" width="118" height="8" rx="4" fill="#e2e8f0"/>
-  <rect x="526" y="547.5" width="65.0" height="8" rx="4" fill="#0f766e"/>
-  <text x="651" y="555.0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#0f766e" text-anchor="start" >11.2%</text>
+  <rect x="526" y="547.5" width="65.0" height="8" rx="4" fill="#334155"/>
+  <text x="651" y="555.0" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#334155" text-anchor="start" >11.2%</text>
   <line x1="680" y1="491" x2="680" y2="570" stroke="#e2e8f0" stroke-width="1"/>
   <text x="692" y="502" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#0f172a" text-anchor="start" >PostgreSQL Tables</text>
   <rect x="692" y="513" width="36" height="15.5" rx="3.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.9"/>
-  <text x="709.875" y="523.7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="7.7" font-weight="600" fill="#1e293b" text-anchor="middle" >users</text>
+  <text x="709.875" y="523.7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="7.7" font-weight="600" fill="#0f172a" text-anchor="middle" >users</text>
   <rect x="740" y="513" width="85" height="15.5" rx="3.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.9"/>
-  <text x="782.625" y="523.7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="7.7" font-weight="600" fill="#1e293b" text-anchor="middle" >behavioral_data</text>
+  <text x="782.625" y="523.7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="7.7" font-weight="600" fill="#0f172a" text-anchor="middle" >behavioral_data</text>
   <rect x="692" y="533" width="56" height="15.5" rx="3.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.9"/>
-  <text x="719.775" y="543.7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="7.7" font-weight="600" fill="#1e293b" text-anchor="middle" >baselines</text>
+  <text x="719.775" y="543.7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="7.7" font-weight="600" fill="#0f172a" text-anchor="middle" >baselines</text>
   <rect x="756" y="533" width="70" height="15.5" rx="3.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.9"/>
-  <text x="791.2" y="543.7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="7.7" font-weight="600" fill="#1e293b" text-anchor="middle" >anomaly_logs</text>
+  <text x="791.2" y="543.7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="7.7" font-weight="600" fill="#0f172a" text-anchor="middle" >anomaly_logs</text>
   <rect x="692" y="553" width="75" height="15.5" rx="3.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.9"/>
-  <text x="729.675" y="563.7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="7.7" font-weight="600" fill="#1e293b" text-anchor="middle" >interventions</text>
+  <text x="729.675" y="563.7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="7.7" font-weight="600" fill="#0f172a" text-anchor="middle" >interventions</text>
   <rect x="772" y="553" width="41" height="15.5" rx="3.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.9"/>
-  <text x="792.35" y="563.7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="7.7" font-weight="600" fill="#1e293b" text-anchor="middle" >alerts</text>
-  <rect x="894" y="392" width="342" height="52" rx="8" fill="#ffffff" stroke="#60a5fa" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
+  <text x="792.35" y="563.7" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="7.7" font-weight="600" fill="#0f172a" text-anchor="middle" >alerts</text>
+  <rect x="894" y="392" width="342" height="52" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
   <rect x="904" y="383.5" width="147.1" height="17" rx="3.5" fill="#0f172a"/>
   <text x="977.55" y="395.2" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#ffffff" text-anchor="middle" >OBF-Psychiatric Dataset</text>
   <text x="908" y="417" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="start" >Nature Scientific Data (Jan 2025) · 45 ADHD patients</text>
   <text x="908" y="432" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.3" font-weight="500" fill="#475569" text-anchor="start" >736 control days · 332 ADHD days · artifacts: .pkl model + scaler + SHAP</text>
-  <rect x="894" y="456" width="166" height="58" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
-  <text x="977" y="482" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="800" fill="#059669" text-anchor="middle" >99%</text>
+  <rect x="894" y="456" width="166" height="58" rx="8" fill="#f8fafc" stroke="#2563eb" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
+  <text x="977" y="482" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="800" fill="#2563eb" text-anchor="middle" >99%</text>
   <text x="977" y="496" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f172a" text-anchor="middle" >Patient detection rate</text>
   <text x="977" y="507" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="7.9" font-weight="500" fill="#64748b" text-anchor="middle" >100 synthetic patients</text>
-  <rect x="1070" y="456" width="166" height="58" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
-  <text x="1153" y="482" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="800" fill="#0f766e" text-anchor="middle" >0 FP</text>
+  <rect x="1070" y="456" width="166" height="58" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
+  <text x="1153" y="482" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="800" fill="#334155" text-anchor="middle" >0 FP</text>
   <text x="1153" y="496" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f172a" text-anchor="middle" >False positive patients</text>
   <text x="1153" y="507" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="7.9" font-weight="500" fill="#64748b" text-anchor="middle" >confusion matrix eval</text>
   <rect x="894" y="524" width="166" height="58" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
   <text x="977" y="550" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="800" fill="#2563eb" text-anchor="middle" >0.8455</text>
   <text x="977" y="564" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f172a" text-anchor="middle" >ROC AUC score</text>
   <text x="977" y="575" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="7.9" font-weight="500" fill="#64748b" text-anchor="middle" >Mann-Whitney U validated</text>
-  <rect x="1070" y="524" width="166" height="58" rx="8" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
-  <text x="1153" y="550" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="800" fill="#6d28d9" text-anchor="middle" >4.7 d</text>
+  <rect x="1070" y="524" width="166" height="58" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.35" filter="url(#cog-card-shadow)"/>
+  <text x="1153" y="550" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="800" fill="#1d4ed8" text-anchor="middle" >4.7 d</text>
   <text x="1153" y="564" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0f172a" text-anchor="middle" >Avg detection lag</text>
   <text x="1153" y="575" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="7.9" font-weight="500" fill="#64748b" text-anchor="middle" >vs 2–4 wk clinic gap</text>
-  <path d="M 689 272 L 689 340 L 728 340 L 728 364" fill="none" stroke="#6d28d9" stroke-width="1.3" stroke-dasharray="5,3.5" marker-end="url(#cog-arrow-purple)"/>
-  <text x="700" y="333" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="600" fill="#6d28d9" text-anchor="start" >POST /analyze + SHAP</text>
+  <path d="M 689 272 L 689 340 L 728 340 L 728 364" fill="none" stroke="#1d4ed8" stroke-width="1.3" stroke-dasharray="5,3.5" marker-end="url(#cog-arrow-purple)"/>
+  <text x="700" y="333" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="600" fill="#1d4ed8" text-anchor="start" >POST /analyze + SHAP</text>
   <path d="M 1170 272 L 1170 340 L 1146 340 L 1146 364" fill="none" stroke="#2563eb" stroke-width="1.3" stroke-dasharray="5,3.5" marker-end="url(#cog-arrow-blue)"/>
   <text x="1062" y="333" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="600" fill="#2563eb" text-anchor="start" >logs &amp; baselines</text>
-  <path d="M 127 272 L 127 340 L 296 340 L 296 364" fill="none" stroke="#0f766e" stroke-width="1.3" stroke-dasharray="5,3.5" marker-end="url(#cog-arrow-teal)"/>
-  <text x="136" y="333" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="600" fill="#0f766e" text-anchor="start" >dashboards &amp; alerts</text>
+  <path d="M 127 272 L 127 340 L 296 340 L 296 364" fill="none" stroke="#334155" stroke-width="1.3" stroke-dasharray="5,3.5" marker-end="url(#cog-arrow-teal)"/>
+  <text x="136" y="333" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="600" fill="#334155" text-anchor="start" >dashboards &amp; alerts</text>
   <text x="640" y="622" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="500" fill="#64748b" text-anchor="middle" >AthillaZaidan/Cognify · Privacy-first passive behavioral monitoring · Trained offline on OBF-Psychiatric (9/9 features significant, v3 report)</text>
 </svg>
